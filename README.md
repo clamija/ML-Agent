@@ -12,7 +12,7 @@ python -m venv .venv
 pip install flask flask-cors pandas numpy scikit-learn joblib requests openpyxl
 ```
 
-The scripts read `data/data_2024-06-13_2025-06-13.xlsx`. The folder currently has the same data as a CSV, so save it as that Excel file before you continue.
+The scripts read `data/data_2024-06-13_2025-06-13.xlsx`.
 
 Put your Visual Crossing API key in `API_KEY` in `backend/app.py`.
 
